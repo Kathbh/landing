@@ -1,0 +1,31 @@
+.how-it-works {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.card {
+  width: 30%;
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.icon {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+}
+
